@@ -1,0 +1,584 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 90;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		65CAD48C2FFD3EC000FCD018 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65CAD4762FFD3EBE00FCD018 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 65CAD47D2FFD3EBE00FCD018;
+			remoteInfo = VoiceNotesAI;
+		};
+		65CAD4962FFD3EC000FCD018 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65CAD4762FFD3EBE00FCD018 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 65CAD47D2FFD3EBE00FCD018;
+			remoteInfo = VoiceNotesAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		65CAD47E2FFD3EBE00FCD018 /* VoiceNotesAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VoiceNotesAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		65CAD48B2FFD3EC000FCD018 /* VoiceNotesAITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VoiceNotesAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		65CAD4952FFD3EC000FCD018 /* VoiceNotesAIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VoiceNotesAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		65CAD4802FFD3EBE00FCD018 /* VoiceNotesAI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VoiceNotesAI;
+			sourceTree = "<group>";
+		};
+		65CAD48E2FFD3EC000FCD018 /* VoiceNotesAITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VoiceNotesAITests;
+			sourceTree = "<group>";
+		};
+		65CAD4982FFD3EC000FCD018 /* VoiceNotesAIUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VoiceNotesAIUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		65CAD47B2FFD3EBE00FCD018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		65CAD4882FFD3EC000FCD018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		65CAD4922FFD3EC000FCD018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		65CAD4752FFD3EBE00FCD018 = {
+			isa = PBXGroup;
+			children = (
+				65CAD4802FFD3EBE00FCD018 /* VoiceNotesAI */,
+				65CAD48E2FFD3EC000FCD018 /* VoiceNotesAITests */,
+				65CAD4982FFD3EC000FCD018 /* VoiceNotesAIUITests */,
+				65CAD47F2FFD3EBE00FCD018 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		65CAD47F2FFD3EBE00FCD018 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				65CAD47E2FFD3EBE00FCD018 /* VoiceNotesAI.app */,
+				65CAD48B2FFD3EC000FCD018 /* VoiceNotesAITests.xctest */,
+				65CAD4952FFD3EC000FCD018 /* VoiceNotesAIUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		65CAD47D2FFD3EBE00FCD018 /* VoiceNotesAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65CAD49F2FFD3EC000FCD018 /* Build configuration list for PBXNativeTarget "VoiceNotesAI" */;
+			buildPhases = (
+				65CAD47A2FFD3EBE00FCD018 /* Sources */,
+				65CAD47B2FFD3EBE00FCD018 /* Frameworks */,
+				65CAD47C2FFD3EBE00FCD018 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				65CAD4802FFD3EBE00FCD018 /* VoiceNotesAI */,
+			);
+			name = VoiceNotesAI;
+			productName = VoiceNotesAI;
+			productReference = 65CAD47E2FFD3EBE00FCD018 /* VoiceNotesAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		65CAD48A2FFD3EC000FCD018 /* VoiceNotesAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65CAD4A22FFD3EC000FCD018 /* Build configuration list for PBXNativeTarget "VoiceNotesAITests" */;
+			buildPhases = (
+				65CAD4872FFD3EC000FCD018 /* Sources */,
+				65CAD4882FFD3EC000FCD018 /* Frameworks */,
+				65CAD4892FFD3EC000FCD018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				65CAD48D2FFD3EC000FCD018 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				65CAD48E2FFD3EC000FCD018 /* VoiceNotesAITests */,
+			);
+			name = VoiceNotesAITests;
+			productName = VoiceNotesAITests;
+			productReference = 65CAD48B2FFD3EC000FCD018 /* VoiceNotesAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		65CAD4942FFD3EC000FCD018 /* VoiceNotesAIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65CAD4A52FFD3EC000FCD018 /* Build configuration list for PBXNativeTarget "VoiceNotesAIUITests" */;
+			buildPhases = (
+				65CAD4912FFD3EC000FCD018 /* Sources */,
+				65CAD4922FFD3EC000FCD018 /* Frameworks */,
+				65CAD4932FFD3EC000FCD018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				65CAD4972FFD3EC000FCD018 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				65CAD4982FFD3EC000FCD018 /* VoiceNotesAIUITests */,
+			);
+			name = VoiceNotesAIUITests;
+			productName = VoiceNotesAIUITests;
+			productReference = 65CAD4952FFD3EC000FCD018 /* VoiceNotesAIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		65CAD4762FFD3EBE00FCD018 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					65CAD47D2FFD3EBE00FCD018 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					65CAD48A2FFD3EC000FCD018 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 65CAD47D2FFD3EBE00FCD018;
+					};
+					65CAD4942FFD3EC000FCD018 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 65CAD47D2FFD3EBE00FCD018;
+					};
+				};
+			};
+			buildConfigurationList = 65CAD4792FFD3EBE00FCD018 /* Build configuration list for PBXProject "VoiceNotesAI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 65CAD4752FFD3EBE00FCD018;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 90;
+			productRefGroup = 65CAD47F2FFD3EBE00FCD018 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				65CAD47D2FFD3EBE00FCD018 /* VoiceNotesAI */,
+				65CAD48A2FFD3EC000FCD018 /* VoiceNotesAITests */,
+				65CAD4942FFD3EC000FCD018 /* VoiceNotesAIUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		65CAD47C2FFD3EBE00FCD018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		65CAD4892FFD3EC000FCD018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		65CAD4932FFD3EC000FCD018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		65CAD47A2FFD3EBE00FCD018 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		65CAD4872FFD3EC000FCD018 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		65CAD4912FFD3EC000FCD018 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		65CAD48D2FFD3EC000FCD018 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 65CAD47D2FFD3EBE00FCD018 /* VoiceNotesAI */;
+			targetProxy = 65CAD48C2FFD3EC000FCD018 /* PBXContainerItemProxy */;
+		};
+		65CAD4972FFD3EC000FCD018 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 65CAD47D2FFD3EBE00FCD018 /* VoiceNotesAI */;
+			targetProxy = 65CAD4962FFD3EC000FCD018 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		65CAD49D2FFD3EC000FCD018 /* Debug configuration for PBXProject "VoiceNotesAI" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		65CAD49E2FFD3EC000FCD018 /* Release configuration for PBXProject "VoiceNotesAI" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		65CAD4A02FFD3EC000FCD018 /* Debug configuration for PBXNativeTarget "VoiceNotesAI" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "VoiceNotesAI needs microphone access to record voice notes.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "VoiceNotesAI uses speech recognition to convert recordings into text.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Ysh.VoiceNotesAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		65CAD4A12FFD3EC000FCD018 /* Release configuration for PBXNativeTarget "VoiceNotesAI" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "VoiceNotesAI needs microphone access to record voice notes.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "VoiceNotesAI uses speech recognition to convert recordings into text.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Ysh.VoiceNotesAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		65CAD4A32FFD3EC000FCD018 /* Debug configuration for PBXNativeTarget "VoiceNotesAITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Ysh.VoiceNotesAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VoiceNotesAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VoiceNotesAI";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		65CAD4A42FFD3EC000FCD018 /* Release configuration for PBXNativeTarget "VoiceNotesAITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Ysh.VoiceNotesAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VoiceNotesAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VoiceNotesAI";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		65CAD4A62FFD3EC000FCD018 /* Debug configuration for PBXNativeTarget "VoiceNotesAIUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Ysh.VoiceNotesAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = VoiceNotesAI;
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		65CAD4A72FFD3EC000FCD018 /* Release configuration for PBXNativeTarget "VoiceNotesAIUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Ysh.VoiceNotesAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = VoiceNotesAI;
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		65CAD4792FFD3EBE00FCD018 /* Build configuration list for PBXProject "VoiceNotesAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65CAD49D2FFD3EC000FCD018 /* Debug configuration for PBXProject "VoiceNotesAI" */,
+				65CAD49E2FFD3EC000FCD018 /* Release configuration for PBXProject "VoiceNotesAI" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		65CAD49F2FFD3EC000FCD018 /* Build configuration list for PBXNativeTarget "VoiceNotesAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65CAD4A02FFD3EC000FCD018 /* Debug configuration for PBXNativeTarget "VoiceNotesAI" */,
+				65CAD4A12FFD3EC000FCD018 /* Release configuration for PBXNativeTarget "VoiceNotesAI" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		65CAD4A22FFD3EC000FCD018 /* Build configuration list for PBXNativeTarget "VoiceNotesAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65CAD4A32FFD3EC000FCD018 /* Debug configuration for PBXNativeTarget "VoiceNotesAITests" */,
+				65CAD4A42FFD3EC000FCD018 /* Release configuration for PBXNativeTarget "VoiceNotesAITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		65CAD4A52FFD3EC000FCD018 /* Build configuration list for PBXNativeTarget "VoiceNotesAIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65CAD4A62FFD3EC000FCD018 /* Debug configuration for PBXNativeTarget "VoiceNotesAIUITests" */,
+				65CAD4A72FFD3EC000FCD018 /* Release configuration for PBXNativeTarget "VoiceNotesAIUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 65CAD4762FFD3EBE00FCD018 /* Project object */;
+}
